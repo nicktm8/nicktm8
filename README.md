@@ -95,7 +95,7 @@ me.say_hi()
 |---|---|---|
 | 🤖 Machine Learning | `███████░░░░░░░░░░░░░` 35% | *In progress* |
 | 🧪 Scikit-Learn | `██████░░░░░░░░░░░░░░` 30% | *In progress* |
-| 🔥 TensorFlow / Keras | `███░░░░░░░░░░░░░░░░░` 15% | *In progress* |
+| 🔥 TensorFlow / Keras | `████░░░░░░░░░░░░░░░░` 20% | *In progress* |
 | ⚡ PyTorch | `███░░░░░░░░░░░░░░░░░` 15% | *In progress* |
 
 
