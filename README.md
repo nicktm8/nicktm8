@@ -127,7 +127,7 @@ me.say_hi()
 ### 📚 Learning
 - [x] 🐍 Master Python fundamentals & OOP
 - [ ] 📊 Complete data analysis with Pandas & NumPy
-- [ ] ☁️ Learn AWS fundamentals (S3, Lambda)
+- [x] ☁️ Learn AWS fundamentals (S3, Lambda)
 - [ ] 🤖 Complete ML fundamentals with Scikit-Learn
 
 ### 🛠️ Building
