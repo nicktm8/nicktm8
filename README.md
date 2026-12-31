@@ -93,7 +93,7 @@ me.say_hi()
 
 | Skill | Level | Applied In |
 |---|---|---|
-| 🤖 Machine Learning | `████████░░░░░░░░░░░░` 40% | *In progress* |
+| 🤖 Machine Learning | `█████████░░░░░░░░░░░` 45% | *In progress* |
 | 🧪 Scikit-Learn | `██████░░░░░░░░░░░░░░` 30% | *In progress* |
 | 🔥 TensorFlow / Keras | `████░░░░░░░░░░░░░░░░` 20% | *In progress* |
 | ⚡ PyTorch | `███░░░░░░░░░░░░░░░░░` 15% | *In progress* |
